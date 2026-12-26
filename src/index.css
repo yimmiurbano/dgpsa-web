@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@font-face { font-family: 'Montserrat'; font-weight: 300; font-display: swap; src: url('./assets/fonts/montserrat-light-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-weight: 400; font-display: swap; src: url('./assets/fonts/montserrat-regular-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-weight: 500; font-display: swap; src: url('./assets/fonts/montserrat-medium-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-weight: 600; font-display: swap; src: url('./assets/fonts/montserrat-semibold-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-weight: 700; font-display: swap; src: url('./assets/fonts/montserrat-bold-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-weight: 400; font-display: swap; src: url('./assets/fonts/lora-regular-webfont.woff2') format('woff2'); }
+@font-face { font-family: 'icomoon'; src: url('./assets/fonts/icomoon.woff') format('woff'); }
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --font-serif: 'Lora', serif;
+  --color-brand: #39b54a;
+  --color-ink: #111111;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--color-ink);
+    color: #757575;
+    font-family: var(--font-serif);
+    font-size: 17px;
+    line-height: 1.765;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-wrap: break-word;
+  }
+}
+
+@layer components {
+  /* Contenedor equivalente al .row + columna de la plantilla original */
+  .container-row {
+    width: 94%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+  @media (max-width: 600px) {
+    .container-row { width: 100%; padding-inline: 25px; }
+  }
+}
+
+.icon { font-family: 'icomoon'; font-style: normal; line-height: 1; }
+
+@keyframes hero-in {
+  from { opacity: 0; transform: translate3d(0, 150%, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes line-pulse {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

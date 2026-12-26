@@ -22,7 +22,7 @@ export default function Hero({ ready }: { ready: boolean }) {
       id="home"
       className="relative flex flex-col justify-center overflow-hidden pb-[156px] min-h-[max(100vh,786px)] max-[500px]:min-h-[max(100vh,642px)] max-[400px]:min-h-[max(100vh,630px)]"
     >
-      <div ref={bg} className="absolute inset-0 bg-[url('/images/hero-bg.jpg')] bg-cover bg-center" />
+      <div ref={bg} className="absolute inset-0 bg-[url('/images/hero-almacen.jpg')] bg-cover bg-center" />
       <div className="absolute inset-0 bg-black/60" />
       <div className="absolute inset-0 bg-linear-to-b from-transparent to-black/80 opacity-40" />
 
@@ -32,10 +32,10 @@ export default function Hero({ ready }: { ready: boolean }) {
         }`}
       >
         <h3 className="mb-3 ml-1.5 font-sans text-[16px] leading-[1.25] font-medium tracking-[3px] text-white/50 uppercase max-[800px]:text-[15px]">
-          Bienvenido a DGP sa
+          Bienvenido a DICOPE
         </h3>
         <h1 className="mb-[18px] font-sans text-[63px] leading-[1.333] font-medium tracking-[-1px] text-white max-[1500px]:text-[60px] max-[1200px]:text-[55px] max-[1000px]:text-[46px] max-[800px]:text-[40px] max-[600px]:text-[38px] max-[500px]:text-[35px] max-[450px]:text-[33px] max-[400px]:text-[32px]">
-          Somos una empresa argentina <br className="max-[1000px]:hidden" />
+          Somos una empresa peruana <br className="max-[1000px]:hidden" />
           dedicada a la distribución <br className="max-[1000px]:hidden" />
           de publicaciones <br className="max-[1000px]:hidden" />
           en el interior del país.

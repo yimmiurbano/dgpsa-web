@@ -8,7 +8,7 @@ export default function About() {
     <section id="about" className="bg-brand relative pt-[162px] pb-[90px] text-[#010507] max-[600px]:pt-[120px]">
       <SectionHeader
         eyebrow="Bienvenido"
-        title="Nosotros somos DGP"
+        title="Nosotros somos DICOPE"
         eyebrowClass="text-black"
         titleClass="display-1 text-white"
         separator="light"

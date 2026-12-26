@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 277 44" width="277" height="44" role="img" aria-label="DICOPE">
+  <!-- Isotipo: lomo y páginas de una publicación que forman una D -->
+  <g fill="#39b54a">
+    <path d="M0 0h8v44H0z"/>
+    <path d="M12 0h8c13.3 0 24 9.8 24 22S33.300 44 20 44h-8z"/>
+  </g>
+  <g transform="translate(58 2)" fill="none" stroke="#111111" stroke-width="7">
+    <path transform="translate(0 0)" d="M3.5 3.5H14C23 3.5 30 10.5 30 20S23 36.5 14 36.5H3.5Z"/>
+    <path transform="translate(42 0)" d="M3.5 0V40"/>
+    <path transform="translate(58 0)" d="M32 9C28.5 5.5 24.500 3.500 20 3.500C11 3.500 3.500 10.500 3.500 20S11 36.500 20 36.500C24.500 36.500 28.500 34.500 32 31"/>
+    <path transform="translate(101 0)" d="M36.500 20C36.500 29.500 29 36.500 20 36.500S3.500 29.500 3.500 20S11 3.500 20 3.500S36.500 10.500 36.500 20Z"/>
+    <path transform="translate(150 0)" d="M3.5 40V3.5H17C23 3.500 27.500 8 27.500 14S23 24.500 17 24.500H3.5"/>
+    <path transform="translate(190 0)" d="M27 3.5H3.5V36.5H27M3.5 20H23"/>
+  </g>
+</svg>

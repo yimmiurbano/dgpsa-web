@@ -16,7 +16,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative bg-[#151515] bg-[url('/images/contact-bg.jpg')] bg-center bg-no-repeat pt-[150px] pb-[120px] text-white/50 max-[600px]:pt-[120px] max-[600px]:pb-0"
+      className="relative bg-[#151515] bg-[url('/images/contacto-fondo.jpg')] bg-cover bg-center bg-no-repeat pt-[150px] pb-[120px] text-white/50 max-[600px]:pt-[120px] max-[600px]:pb-0"
     >
       <div className="absolute inset-0 bg-[#151515]/80" />
       <span className="bg-brand absolute -top-[102px] left-1/2 -ml-px block h-[204px] w-0.5 max-[600px]:-top-[72px] max-[600px]:h-36" />
@@ -25,7 +25,7 @@ export default function Contact() {
         <SectionHeader eyebrow="Contáctenos" title="Podemos ayudarlo con su proyecto!" titleClass="text-white" />
 
         <Reveal className="relative mx-auto flow-root w-[94%] max-w-[1000px] bg-black/20 py-[60px] font-sans text-[15px] leading-loose font-light text-white/40 max-[1200px]:max-w-[900px] max-[1000px]:max-w-[700px] max-[600px]:w-full max-[600px]:pb-[120px] max-[600px]:text-center">
-          <div className="absolute inset-y-0 right-0 w-[35%] bg-[#121212] max-[1000px]:hidden" />
+          <div className="absolute inset-y-0 right-0 w-[35%] bg-[#121212] bg-[url('/images/contacto-oficina.jpg')] bg-cover bg-center max-[1000px]:hidden" />
           <div className="relative w-[35%] px-[50px] max-[1000px]:w-full max-[600px]:px-5 max-[400px]:px-[5px]">
             <h3 className="mb-[66px] font-sans text-[13px] leading-[1.385] font-medium tracking-[1.6px] text-white uppercase max-[1000px]:hidden">
               Información de Contacto

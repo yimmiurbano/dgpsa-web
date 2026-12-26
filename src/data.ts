@@ -2,7 +2,7 @@ export const navLinks = [
   { href: '#home', label: 'Inicio' },
   { href: '#about', label: 'Sobre Nosotros' },
   { href: '#services', label: 'Servicios' },
-  { href: '#clients', label: 'Clientes' },
+  { href: '#clients', label: 'Aliados' },
   { href: '#contact', label: 'Contacto' },
 ]
 
@@ -36,26 +36,13 @@ export const services = [
   },
 ]
 
-export const clients = [
-  { name: 'Planeta', logo: '/images/clients/Planeta.png' },
-  { name: 'Salvat', logo: '/images/clients/Salvat.png' },
-  { name: 'Selecciones', logo: '/images/clients/Selecciones.png' },
-  { name: 'RBA', logo: '/images/clients/rba2.png' },
-  { name: 'Emse Publishing', logo: '/images/clients/emse.png' },
-  { name: 'Ediciones de Mente', logo: '/images/clients/Juegos.jpg' },
-  { name: 'Vértice', logo: '/images/clients/vertice.png' },
-  { name: 'Le Monde', logo: '/images/clients/lemonde.png' },
+export const allies = [
+  { name: 'AGENCSI', logo: '/images/agencsi-logo.svg', url: 'https://agencsi.com' },
+  { name: 'Tu Colección.pe', logo: '/images/clients/tucoleccion.png', url: 'https://www.tucoleccion.pe/' },
 ]
 
 export const contact = {
-  address: ['Alvarado 1118', '1290 - Barracas - CABA', 'Argentina'],
-  emails: ['dsoukiassian@dgpsa.com.ar', 'dgp@dgpsa.com.ar'],
-  phones: [
-    '(+54) 11 4301 9996',
-    '(+54) 11 4301 9970',
-    '(+54) 11 4301 9975',
-    '(+54) 11 4301 9977',
-    'Móvil: 11 3783 2342',
-    'Móvil: 11 5022 5086',
-  ],
+  address: ['Lima Metropolitana', 'Perú'],
+  emails: ['contacto@dicope.com.pe'],
+  phones: ['(+51) 908 920 824', '(+51) 936 708 451'],
 }

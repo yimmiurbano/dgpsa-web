@@ -1,7 +1,7 @@
 import Reveal from './Reveal'
 
 type Props = {
-  eyebrow: string
+  eyebrow?: string
   title: string
   eyebrowClass?: string
   titleClass?: string
@@ -21,11 +21,13 @@ export default function SectionHeader({ eyebrow, title, eyebrowClass = 'text-bra
           : ''
       }`}
     >
-      <h3
-        className={`font-sans text-[17px] leading-[1.333] font-bold tracking-[2.5px] uppercase max-[600px]:text-[15px] ${eyebrowClass}`}
-      >
-        {eyebrow}
-      </h3>
+      {eyebrow && (
+        <h3
+          className={`font-sans text-[17px] leading-[1.333] font-bold tracking-[2.5px] uppercase max-[600px]:text-[15px] ${eyebrowClass}`}
+        >
+          {eyebrow}
+        </h3>
+      )}
       <h2
         className={`mb-[18px] font-sans leading-[1.25] font-medium tracking-[-1px] ${
           display1

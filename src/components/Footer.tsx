@@ -1,27 +1,45 @@
 import { useScrolledPast } from '../hooks/useScrolledPast'
+import Brand from './Brand'
 
 export default function Footer() {
   const showTop = useScrolledPast(499)
 
   return (
     <footer className="bg-ink pt-[90px] pb-[60px] text-center font-sans text-[15px] leading-loose font-light text-white/30">
-      <div className="mx-auto w-[94%] max-w-[980px] text-left max-[800px]:max-w-[600px] max-[600px]:text-center">
-        <div className="w-1/2 pr-10 pl-5 max-[800px]:w-full max-[800px]:px-[15px]">
-          <img src="/images/logo-footer.png" alt="DGP sa" width={85} height={28} className="-mt-1.5 mb-9 max-[600px]:mx-auto" />
-          Una empresa argentina dedicada a la distribución de publicaciones en el interior del país.
+      <div className="mx-auto flex w-[94%] max-w-[980px] items-center justify-between gap-10 px-5 text-left max-[800px]:max-w-[600px] max-[600px]:flex-col max-[600px]:text-center">
+        <div className="max-w-[440px]">
+          <Brand className="mb-6 block" />
+          Una empresa peruana dedicada a la distribución de publicaciones en el interior del país.
         </div>
+
+        <a
+          href="https://www.tucoleccion.pe/"
+          target="_blank"
+          rel="noreferrer"
+          className="group block shrink-0 text-center transition-colors duration-300 hover:text-white/60"
+        >
+          <img src="/images/logo-tucoleccion.png" alt="Tu Colección.pe" width={110} height={70} className="mx-auto mb-2" />
+          <span className="group-hover:text-brand text-white transition-colors">Tucoleccion.pe</span> es una marca de DICOPE
+        </a>
       </div>
 
       <div className="mt-[54px] px-5 text-[14px] max-[600px]:pb-1.5">
-        <span className="inline-block after:pr-2.5 after:pl-3 after:text-white/5 after:content-['|'] max-[600px]:block max-[600px]:after:hidden">
-          © Copyright DGPsa 2020
-        </span>
-        <span className="inline-block max-[600px]:block">
-          Site Template by{' '}
-          <a href="https://www.colorlib.com/" target="_blank" rel="noreferrer" className="hover:text-brand text-white transition-colors duration-300">
-            Colorlib
-          </a>
-        </span>
+        <a
+          href="https://agencsi.com"
+          target="_blank"
+          rel="noreferrer"
+          className="group inline-flex items-center gap-3 transition-colors duration-300 hover:text-white"
+        >
+          Creado por
+          {/* El logo original es casi negro: se invierte a blanco para el fondo oscuro */}
+          <img
+            src="/images/agencsi-logo.svg"
+            alt="AGENCSI"
+            width={72}
+            height={23}
+            className="opacity-60 brightness-0 invert transition-opacity duration-300 group-hover:opacity-100"
+          />
+        </a>
       </div>
 
       <a

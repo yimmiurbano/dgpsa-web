@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useScrolledPast } from '../hooks/useScrolledPast'
 import { navLinks } from '../data'
+import Brand from './Brand'
 
 export default function Header() {
   const [open, setOpen] = useState(false)
@@ -22,8 +23,8 @@ export default function Header() {
 
   return (
     <header className="absolute top-0 z-[500] h-24 w-full max-[600px]:h-[90px]">
-      <a href="#home" className="absolute top-1/2 left-10 mt-[4px] block w-20 -translate-y-1/2 max-[600px]:left-[30px]">
-        <img src="/images/logo-footer.png" alt="DGP sa" width={80} height={26} />
+      <a href="#home" className="absolute top-1/2 left-10 mt-[4px] block -translate-y-1/2 max-[600px]:left-[30px]">
+        <Brand />
       </a>
 
       <button

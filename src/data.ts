@@ -8,9 +8,8 @@ export const navLinks = [
 
 export const stats = [
   { value: 3000, suffix: '+', label: 'Puntos de venta' },
-  { value: 500, suffix: '+', label: 'Ediciones mensuales' },
-  { value: 1, suffix: 'Millón', label: 'Ejemplares Mensuales' },
-  { value: 40, suffix: '+', label: 'Años de trayectoria' },
+  { value: 1, suffix: 'Millón', label: 'Ejemplares Anuales' },
+  { value: 10, suffix: '+', label: 'Años de trayectoria' },
 ]
 
 export const services = [
